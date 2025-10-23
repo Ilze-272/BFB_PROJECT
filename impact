@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FoodShare Pretoria Impact Tracker - See how we're reducing food waste together">
+    <title>Impact Tracker - FoodShare Pretoria</title>
+    
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-heart-fill text-success"></i> FoodShare Pretoria
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">FoodShare</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="browse-listings.html">Browse Listings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="create-listing.html">Create Listing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="impact.html">Impact Tracker</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <!-- Page Header -->
+        <header class="text-center mb-5">
+            <h1 class="display-4 fw-bold mb-2">Our Community Impact</h1>
+            <p class="lead text-muted">Together we're making a difference in reducing food waste across Pretoria</p>
+        </header>
+
+        <!-- Main Impact Statistics -->
+        <section class="impact-card">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="impact-stat">
+                        <div class="impact-stat-value">
+                            <i class="bi bi-award-fill"></i> 37.5
+                        </div>
+                        <div class="impact-stat-label">KG Food Saved</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="impact-stat border-start border-end border-white">
+                        <div class="impact-stat-value">
+                            <i class="bi bi-list-ul"></i> 3
+                        </div>
+                        <div class="impact-stat-label">Active Listings</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="impact-stat">
+                        <div class="impact-stat-value">
+                            <i class="bi bi-check-circle-fill"></i> 8
+                        </div>
+                        <div class="impact-stat-label">Total Reservations</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breakdown by Category -->
+        <div class="row mt-5">
+            <div class="col-lg-6 mb-4">
+                <article class="breakdown-card h-100">
+                    <h2 class="h4 mb-4">
+                        <i class="bi bi-pie-chart-fill text-primary"></i> Breakdown by Category
+                    </h2>
+                    
+                    <div class="breakdown-item">
+                        <div>
+                            <span class="badge badge-category prepared-meals me-2">Prepared Meals</span>
+                            <span class="breakdown-label">Prepared Meals</span>
+                        </div>
+                        <span class="breakdown-value">1</span>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div>
+                            <span class="badge badge-category bakery me-2">Bakery</span>
+                            <span class="breakdown-label">Bakery</span>
+                        </div>
+                        <span class="breakdown-value">1</span>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div>
+                            <span class="badge badge-category produce me-2">Produce</span>
+                            <span class="breakdown-label">Produce</span>
+                        </div>
+                        <span class="breakdown-value">1</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-6 mb-4">
+                <article class="breakdown-card h-100">
+                    <h2 class="h4 mb-4">
+                        <i class="bi bi-people-fill text-primary"></i> Contributors by Role
+                    </h2>
+                    
+                    <div class="breakdown-item">
+                        <div>
+                            <i class="bi bi-shop text-warning me-2 fs-5"></i>
+                            <span class="breakdown-label">Restaurants</span>
+                        </div>
+                        <span class="breakdown-value">1</span>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div>
+                            <i class="bi bi-cart3 text-info me-2 fs-5"></i>
+                            <span class="breakdown-label">Shops</span>
+                        </div>
+                        <span class="breakdown-value">1</span>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div>
+                            <i class="bi bi-heart text-danger me-2 fs-5"></i>
+                            <span class="breakdown-label">Charities</span>
+                        </div>
+                        <span class="breakdown-value">1</span>
+                    </div>
+                    
+                    <div class="breakdown-item">
+                        <div>
+                            <i class="bi bi-person text-success me-2 fs-5"></i>
+                            <span class="breakdown-label">Individuals</span>
+                        </div>
+                        <span class="breakdown-value">1</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Environmental Impact -->
+        <section class="row mt-4">
+            <div class="col-12">
+                <div class="card border-success">
+                    <div class="card-body p-4">
+                        <h2 class="h4 mb-3">
+                            <i class="bi bi-globe-americas text-success"></i> Environmental Impact
+                        </h2>
+                        <p class="mb-3">By saving <strong>37.5 kg</strong> of food from going to waste, our community has prevented:</p>
+                        
+                        <div class="row text-center">
+                            <div class="col-md-4 mb-3 mb-md-0">
+                                <div class="p-3 bg-light rounded">
+                                    <i class="bi bi-cloud-fill fs-1 text-primary d-block mb-2"></i>
+                                    <h3 class="h2 mb-1">~112.5</h3>
+                                    <p class="small text-muted mb-0">kg CO₂ emissions<br><span class="text-muted">(estimated)</span></p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3 mb-md-0">
+                                <div class="p-3 bg-light rounded">
+                                    <i class="bi bi-droplet-fill fs-1 text-info d-block mb-2"></i>
+                                    <h3 class="h2 mb-1">~1,875</h3>
+                                    <p class="small text-muted mb-0">liters of water saved<br><span class="text-muted">(estimated)</span></p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="p-3 bg-light rounded">
+                                    <i class="bi bi-tree-fill fs-1 text-success d-block mb-2"></i>
+                                    <h3 class="h2 mb-1">~19</h3>
+                                    <p class="small text-muted mb-0">meals provided<br><span class="text-muted">(based on 2kg/meal)</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="text-center mt-5 mb-4">
+            <div class="card bg-primary text-white border-0">
+                <div class="card-body p-5">
+                    <h2 class="h3 mb-3">Join the Movement!</h2>
+                    <p class="lead mb-4">Help us reach our goal of saving 1,000 kg of food by the end of the year.</p>
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                        <a href="create-listing.html" class="btn btn-light btn-lg px-4">
+                            <i class="bi bi-plus-circle"></i> List Your Food
+                        </a>
+                        <a href="browse-listings.html" class="btn btn-outline-light btn-lg px-4">
+                            <i class="bi bi-search"></i> Browse Listings
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0 text-muted">&copy; 2025 FoodShare Pretoria. Reducing food waste, one meal at a time.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0 text-muted">
+                        <i class="bi bi-heart-fill text-danger"></i> Built with care for our community
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
